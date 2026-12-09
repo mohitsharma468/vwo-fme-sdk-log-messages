@@ -18,7 +18,11 @@
   "SETTINGS_USING_CACHED_SETTINGS": "Serving settings from cache because alwaysUseCachedSettings is enabled in the init options",
 
   "CLIENT_INITIALIZED": "{brand} Client initialized",
-
+  "FLAG_EVALUATION_RESULT": "Feature:{featureKey} is evaluated as {status}{detail}",
+  "HOLDOUT_RESULT": "Flag holdout evaluation {outcome}: {detail}",
+  "ROLLOUT_RESULT": "Flag rollout evaluation {outcome}: {detail}",
+  "EXPERIMENT_RESULT": "Flag experiment evaluation {outcome}: {detail}",
+  "PERSONALIZE_RESULT": "Flag personalize evaluation {outcome}: {detail}",
   "STORED_VARIATION_FOUND": "Variation {variationKey} found in storage for the user {userId} for the {experimentType} experiment:{experimentKey}",
 
   "USER_PART_OF_CAMPAIGN": "User ID:{userId} is {notPart} part of experiment:{campaignKey}",
